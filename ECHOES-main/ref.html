@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECHOES - Interactive Stories</title>
+    <link rel="stylesheet" href="ref.css">
+</head>
+<body>
+    <div id="cursor-character">
+        <svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+            <g id="character-body">
+                <!-- Head -->
+                <circle cx="30" cy="22" r="10" fill="#a8b5a0" opacity="0.95"/>
+                <!-- Hat -->
+                <path d="M 20 22 Q 30 10, 40 22 Z" fill="#4e6c5b" opacity="0.9"/>
+                <!-- Eyes -->
+                <circle cx="27" cy="21" r="1.5" fill="#2a2f2e"/>
+                <circle cx="33" cy="21" r="1.5" fill="#2a2f2e"/>
+            </g>
+        </svg>
+    </div>
+
+    <div id="hero-page" class="page active">
+        <div class="hero-content">
+            <h1 class="hero-title">ECHOES</h1>
+            <p class="hero-subtitle">Five New Stories</p>
+            <button class="enter-btn" onclick="showStorySelection()"><span>Enter</span></button>
+        </div>
+    </div>
+
+    <!-- Story Selection Page -->
+    <div id="story-selection" class="page">
+        <div class="container">
+            <h2 class="selection-title">Choose Your Story</h2>
+            <div class="stories-grid">
+                <!-- Story 1: Fantasy -->
+                <div class="story-card" onclick="startStory('dragon-quest')" data-story="dragon-quest">
+                    <div class="story-icon">🐉</div>
+                    <h3>The Dragon's Quest</h3>
+                    <p class="genre-tag">Fantasy • Ages 8-12</p>
+                    <p class="story-teaser">A young adventurer discovers a magical dragon egg in the forbidden forest...</p>
+                </div>
+
+                <!-- Story 2: Mystery -->
+                <div class="story-card" onclick="startStory('midnight-manor')" data-story="midnight-manor">
+                    <div class="story-icon">🕵️</div>
+                    <h3>Midnight Manor</h3>
+                    <p class="genre-tag">Mystery • Adult</p>
+                    <p class="story-teaser">A detective receives an anonymous invitation to a mansion where secrets lurk in every shadow...</p>
+                </div>
+
+                <!-- Story 3: Sci-Fi -->
+                <div class="story-card" onclick="startStory('last-signal')" data-story="last-signal">
+                    <div class="story-icon">🚀</div>
+                    <h3>The Last Signal</h3>
+                    <p class="genre-tag">Sci-Fi • Young Adult</p>
+                    <p class="story-teaser">Earth's final space station receives a mysterious transmission from deep space...</p>
+                </div>
+
+                <!-- Story 4: Adventure -->
+                <div class="story-card" onclick="startStory('treasure-cove')" data-story="treasure-cove">
+                    <div class="story-icon">🏴‍☠️</div>
+                    <h3>Treasure Cove</h3>
+                    <p class="genre-tag">Adventure • Ages 10-14</p>
+                    <p class="story-teaser">A young pirate discovers a map that leads to the legendary treasure of Captain Silverbeard...</p>
+                </div>
+
+                <!-- Story 5: Thriller -->
+                <div class="story-card" onclick="startStory('echo-chamber')" data-story="echo-chamber">
+                    <div class="story-icon">🎭</div>
+                    <h3>Echo Chamber</h3>
+                    <p class="genre-tag">Thriller • Adult</p>
+                    <p class="story-teaser">A psychologist treating a mysterious patient begins to question their own reality...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Story Playing Page -->
+    <div id="story-page" class="page">
+        <div class="story-container">
+            <div class="story-header">
+                <button class="back-btn" onclick="backToSelection()">← back to stories</button>
+                <div class="progress-container">
+                    <span class="progress-text">choice <span id="choice-count">0</span> of <span id="max-choices">10</span></span>
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="story-content">
+                <h2 id="story-title" class="story-title-display"></h2>
+                <div id="story-text" class="story-text"></div>
+                <div id="choices-container" class="choices-container"></div>
+                <div id="loading-indicator" class="loading-indicator" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>crafting your story...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="ref01.js"></script>
+    <script src="engine.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
