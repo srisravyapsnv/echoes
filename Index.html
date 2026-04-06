@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sravya Parimala</title>
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+    <div id="home">
+        <header class="header">
+            <img src="icon-bg.png" alt="icon" class="logo">
+
+            <nav class="nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+                <a href = "ECHOES-Five-New-Stories/ref.html">Project-Echoes</a>
+            </nav>
+        </header>
+
+        <section class="home-content">
+            <div class="title-container">
+                <div class="title">
+                    <h1 class="first-name">Sravya</h1>
+                    <h1 class="second-name">Parimala</h1>
+                </div>
+                <p class="subtitle">A Passionate Designer Trying To Code</p>
+            </div>
+
+            <img src="face-bg.png" alt="face" class="main-image">
+            <div class="sparkles"></div>
+        </section>
+    </div>
+
+    <div id="about" class="about-section">
+        <div class="about-container">
+            <h1 class="about-title">ABOUT ME</h1>
+            <div class="about-content">
+                <p>
+                    Hello! I'm a designer who loves working towards meaningful and creative ideas. I show a keen interest towards solving algorithmic problems and designing clean and interactive web pages. I have been constantly exploring new technologies, looking for opportunities to learn, build and grow. I am a part-time graphic designer, who is open to work.
+                    <br><br>
+                    Currently I am exploring web technologies and working with cpp. As a side-hustle I am exploring UI/UX as well.
+                </p>
+            </div>
+        </div>
+     </div>
+
+    <div id="skills" class="skills-section">
+        <div class="skills-container">
+            <h1 class="skills-title">
+                SKILLS <span>&amp;</span> TOOLS
+            </h1>
+            <p class="skills-subtitle">
+                I believe great work comes from 
+                <span class="highlight">obsessive curiosity</span>, knowing when to 
+                reach for a brush, a grid, or a line of code.
+            </p>
+            <div class="skills-grid">
+                <span class="pill">Figma</span>
+                <span class="pill">Git</span>
+                <span class="pill">MySQL</span>
+                <span class="pill">Java</span>
+                <span class="pill">Python</span>
+                <span class="pill">C</span>
+                <span class="pill">C++</span>
+                <span class="pill">HTML/CSS</span>
+                <span class="pill">Webflow</span>
+                <span class="pill">JavaScript</span>
+                <span class="pill">GSAP</span>
+                <span class="pill">VerilogHDL</span>
+            </div>
+        </div>
+    </div>
+    <div id="contact">
+        <p class="contact-line reveal">Whether it's a big rebrand or a single beautiful thing</p>
+        <div class="contact-socials reveal">
+            <a href="mailto:srisravyap0610@gmail.com" class="social-link">Mail At</a>
+            <a href="https://github.com/srisravyapsnv" class="social-link">GitHub</a>
+            <a href="https://www.instagram.com/srisravyap/" class="social-link">Instagram</a>
+            <a href="https://www.linkedin.com/in/sravya-parimala-778182358/" class="social-link">LinkedIn</a>
+            <a href="https://drive.google.com/file/d/1f6-DcddBbDFd5ttRjim3KuY-z_w1EOwS/view?usp=sharing" class="social-link">Read.cv</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="f-logo">Sravya Parimala</div>
+    </footer>
+
+
+    <script id="sparkleEffect">
+        const container = document.querySelector('.sparkles');
+
+        function createSparkle() {
+            const sparkle = document.createElement('div');
+            sparkle.classList.add('sparkle');
+
+            sparkle.style.left = Math.random() * 100 + 'vw';
+            sparkle.style.animationDuration = (4 + Math.random() * 4) + 's';
+            sparkle.style.opacity = Math.random();
+
+            container.appendChild(sparkle);
+
+            setTimeout(() => {
+            sparkle.remove();
+            }, 8000);
+        }
+
+        setInterval(createSparkle, 200);
+    </script>
+</body>
+</html>
